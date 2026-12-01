@@ -1,7 +1,7 @@
 # Everything needed to validate, test and build this repository.
 # The Sigma evaluation engine itself needs nothing beyond PyYAML.
 
-PyYAML>=6.0.3
+PyYAML>=6.0.4
 
 # Optional: documentation site (make site)
 mkdocs>=1.6.1
